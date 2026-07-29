@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yxiuhuan.github.io/wangwangyeba/sitemap.xml
